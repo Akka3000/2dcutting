@@ -1,0 +1,17 @@
+# Mörkt tema låses här så att tabellerna — som ritas på canvas och inte går att
+# nå med CSS — följer samma utseende som resten. Skärplanerna ritas fortfarande
+# ljusa: de skrivs ut på papper, och en ritning ska se ut som en ritning.
+
+[theme]
+base = "dark"
+primaryColor = "#5AA9CB"          # ljusad bläckblå, läsbar mot mörk botten
+backgroundColor = "#0E1117"       # botten
+secondaryBackgroundColor = "#161B22"
+textColor = "#FFFFFF"
+font = "sans serif"
+
+[server]
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false

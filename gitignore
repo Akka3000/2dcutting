@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit — hemligheter ska ALDRIG till GitHub.
+# Lägg dem i appens inställningar på Community Cloud i stället.
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Lokala testfiler och utdata
+*.png
+*.pdf
+*.xlsx
+!mall_*.xlsx
