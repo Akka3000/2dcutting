@@ -17,7 +17,6 @@ matplotlib.use("Agg")  # måste sättas före pyplot-importen
 import matplotlib.pyplot as plt
 import pandas as pd
 import streamlit as st
-import streamlit.components.v1 as components
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Circle, Rectangle
 from openpyxl.styles import Font, PatternFill
@@ -37,12 +36,6 @@ from rectpack import (
     PackingBin,
     PackingMode,
     newPacker,
-)
-
-# Verifieringskod för Google Search Console
-components.html(
-    '<meta name="google-site-verification" content="kjrLBOnnBo2XB4rHDZijFXErd1Xpi9Pc47CSrHq8Q9g" />',
-    height=0,
 )
 
 # ---------------------------------------------------------------------------
